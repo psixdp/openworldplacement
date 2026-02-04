@@ -1,0 +1,23 @@
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.vscode/
+.idea/
+.cursor/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node
+node_modules/
+dist/
+
+# UE / Unity / 大型工程示例
+Saved/
+Intermediate/
+Binaries/
